@@ -6,6 +6,6 @@ There are a number of steps involed:
 
 1. Data acquisition  
 2. Clean [[Raw data|Raw_data]]  
-3. Preliminary calculations  [[Go to|prelim_calcs]]
+3. [[Preliminary calculations|Prelim_calcs]]
 4. ADMB model   
 5. Output   
