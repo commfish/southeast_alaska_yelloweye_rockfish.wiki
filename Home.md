@@ -5,7 +5,7 @@ This wiki provides a walkthrough of the steps involved in completing the annual 
 There are a number of steps involed:
 
 1. Data acquisition  
-2. [[Link Text|Raw_data]]  
+2. Clean [[Raw data|Raw_data]]  
 3. Preliminary calculations  
 4. ADMB model   
 5. Output   
